@@ -188,13 +188,6 @@ Développement d'un moteur de résolution automatique de grilles Sudoku avec une
 - **Licence 2 Informatique** — UMMTO, Tizi Ouzou, Algérie (2019 – 2021)
 - **Baccalauréat Mathématiques et Technique** — Algérie (2019)
 
----
-
-## 📊 Statistiques GitHub
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=ourahmoune&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=ourahmoune\&show_icons=true\&theme=radical\&hide_border=true)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ourahmoune&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ourahmoune\&layout=compact\&theme=radical\&hide_border=true)" height="180" /> \</p>
-
----
 
 ## 🌐 Me contacter
 
